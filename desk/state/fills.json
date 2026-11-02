@@ -1,14 +1,7 @@
 {
- "generated_utc": "2026-11-01T16:34:52+00:00",
+ "generated_utc": "2026-11-02T19:56:50+00:00",
  "mode": "DRY-RUN",
  "intents": [
-  {
-   "venue": "FOMO",
-   "side": "buy",
-   "symbol": "PHO / WBNB",
-   "usd": null,
-   "status": "INTENT ONLY - FOMO not connected, never executed"
-  },
   {
    "venue": "alpaca-paper",
    "symbol": "TQQQ",
