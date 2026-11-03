@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-11-02T19:51:54+00:00",
+  "generated_utc": "2026-11-03T17:25:09+00:00",
   "inputs": {
     "liquidity": {
       "green": false,
@@ -10,63 +10,63 @@
     },
     "volatility": {
       "green": true,
-      "vix": 19.42,
-      "as_of": "2026-10-30",
+      "vix": 21.15,
+      "as_of": "2026-11-02",
       "degraded": false
     },
     "credit": {
       "green": false,
-      "hy_oas": 3.44,
-      "chg_4w": 0.34,
-      "as_of": "2026-10-30",
+      "hy_oas": 3.43,
+      "chg_4w": 0.31,
+      "as_of": "2026-11-02",
       "degraded": false
     },
     "btc": {
       "green": true,
-      "close": 76657.43,
-      "sma200": 73161.66,
-      "as_of": "2026-11-02",
+      "close": 77615.99,
+      "sma200": 73164.37,
+      "as_of": "2026-11-03",
       "source": "coingecko"
     },
     "sol": {
       "green": false,
-      "close": 91.05,
-      "sma50": 108.79,
-      "as_of": "2026-11-02",
+      "close": 93.39,
+      "sma50": 108.62,
+      "as_of": "2026-11-03",
       "source": "coingecko"
     },
     "nasdaq": {
       "green": true,
-      "close": 684.33,
-      "sma200": 679.83,
+      "close": 681.09,
+      "sma200": 679.82,
       "as_of": "2026-11-02",
-      "source": "yahoo"
+      "source": "nasdaq.com"
     }
   },
   "fred": {
     "WALCL": {
       "last_date": "2026-10-28",
-      "age_hours": 139.9,
+      "age_hours": 161.4,
       "degraded": false
     },
     "WTREGEN": {
       "last_date": "2026-10-28",
-      "age_hours": 139.9,
+      "age_hours": 161.4,
       "degraded": false
     },
     "RRPONTSYD": {
       "last_date": "2026-11-02",
-      "age_hours": 19.9,
+      "age_hours": 41.4,
       "degraded": false
     },
     "VIXCLS": {
-      "last_date": "2026-10-30",
-      "age_hours": 91.9,
+      "last_date": "2026-11-02",
+      "age_hours": 41.4,
       "degraded": false
     },
     "BAMLH0A0HYM2": {
-      "last_date": "2026-10-30",
-      "age_hours": 91.9,
+      "last_date": "2026-11-02",
+      "age_hours": 41.4,
       "degraded": false
     }
   },
@@ -103,9 +103,9 @@
   },
   "momentum_12_1": {
     "returns": {
-      "BTC": -0.2352,
-      "ETH": -0.3168,
-      "SOL": -0.3681
+      "BTC": -0.2039,
+      "ETH": -0.2537,
+      "SOL": -0.279
     },
     "allocation": {
       "CASH": 1.0

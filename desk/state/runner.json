@@ -1,11 +1,11 @@
 {
- "generated_utc": "2026-11-02T19:56:50+00:00",
- "qqq_close": 690.49,
- "as_of": "2026-10-30",
- "sma200": 679.52,
- "enter_above": 686.31,
- "exit_below": 659.13,
+ "generated_utc": "2026-11-03T17:31:18+00:00",
+ "qqq_close": 681.09,
+ "as_of": "2026-11-02",
+ "sma200": 679.82,
+ "enter_above": 686.61,
+ "exit_below": 659.42,
  "regime": "IN",
- "reason": "above +1% band",
+ "reason": "inside band, holding prior regime (IN)",
  "target": "TQQQ"
 }
