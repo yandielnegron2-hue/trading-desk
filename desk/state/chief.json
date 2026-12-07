@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-11-03T17:28:01+00:00",
+ "generated_utc": "2026-12-07T23:29:06+00:00",
  "tools": {
   "alpaca_paper": "OK (ACTIVE)",
   "geckoterminal": "OK",
@@ -12,8 +12,8 @@
  "dial_ok": true,
  "dial_note": "dial age 0.0h",
  "dials": {
-  "meme": 0.5,
-  "stocks": 0.5,
-  "crypto": 0.33
+  "meme": 0.25,
+  "stocks": 0.25,
+  "crypto": 0.0
  }
 }

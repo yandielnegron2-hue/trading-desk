@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-11-03T17:29:05+00:00",
- "meme_dial": 0.5,
+ "generated_utc": "2026-12-07T23:30:10+00:00",
+ "meme_dial": 0.25,
  "api_calls": 8,
  "pools_seen": 100,
  "oldest_pool_age_h": {
@@ -14,5 +14,5 @@
  ],
  "candidates": [],
  "handed_on": [],
- "note": "handed to judge; coverage limited to the newest ~80 pools per chain (GeckoTerminal new_pools pages 1-4)"
+ "note": "meme dial <0.5 or missing: logged only, nothing handed on; coverage limited to the newest ~80 pools per chain (GeckoTerminal new_pools pages 1-4)"
 }

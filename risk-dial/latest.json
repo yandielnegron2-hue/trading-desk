@@ -1,79 +1,79 @@
 {
-  "generated_utc": "2026-11-03T17:25:09+00:00",
+  "generated_utc": "2026-12-07T23:26:14+00:00",
   "inputs": {
     "liquidity": {
       "green": false,
-      "net_liq_bn": 5745.7,
-      "chg_4w_bn": -37.1,
-      "as_of": "2026-10-28",
+      "net_liq_bn": 5774.2,
+      "chg_4w_bn": -16.5,
+      "as_of": "2026-12-02",
       "degraded": false
     },
     "volatility": {
       "green": true,
-      "vix": 21.15,
-      "as_of": "2026-11-02",
+      "vix": 21.67,
+      "as_of": "2026-12-04",
       "degraded": false
     },
     "credit": {
       "green": false,
-      "hy_oas": 3.43,
-      "chg_4w": 0.31,
-      "as_of": "2026-11-02",
+      "hy_oas": 3.55,
+      "chg_4w": 0.13,
+      "as_of": "2026-12-04",
       "degraded": false
     },
     "btc": {
-      "green": true,
-      "close": 77615.99,
-      "sma200": 73164.37,
-      "as_of": "2026-11-03",
+      "green": false,
+      "close": 47944.46,
+      "sma200": 70563.42,
+      "as_of": "2026-12-07",
       "source": "coingecko"
     },
     "sol": {
       "green": false,
-      "close": 93.39,
-      "sma50": 108.62,
-      "as_of": "2026-11-03",
+      "close": 59.53,
+      "sma50": 82.47,
+      "as_of": "2026-12-07",
       "source": "coingecko"
     },
     "nasdaq": {
-      "green": true,
-      "close": 681.09,
-      "sma200": 679.82,
-      "as_of": "2026-11-02",
+      "green": false,
+      "close": 654.41,
+      "sma200": 685.23,
+      "as_of": "2026-12-04",
       "source": "nasdaq.com"
     }
   },
   "fred": {
     "WALCL": {
-      "last_date": "2026-10-28",
-      "age_hours": 161.4,
+      "last_date": "2026-12-02",
+      "age_hours": 143.4,
       "degraded": false
     },
     "WTREGEN": {
-      "last_date": "2026-10-28",
-      "age_hours": 161.4,
+      "last_date": "2026-12-02",
+      "age_hours": 143.4,
       "degraded": false
     },
     "RRPONTSYD": {
-      "last_date": "2026-11-02",
-      "age_hours": 41.4,
+      "last_date": "2026-12-07",
+      "age_hours": 23.4,
       "degraded": false
     },
     "VIXCLS": {
-      "last_date": "2026-11-02",
-      "age_hours": 41.4,
+      "last_date": "2026-12-04",
+      "age_hours": 95.4,
       "degraded": false
     },
     "BAMLH0A0HYM2": {
-      "last_date": "2026-11-02",
-      "age_hours": 41.4,
+      "last_date": "2026-12-04",
+      "age_hours": 95.4,
       "degraded": false
     }
   },
   "dials": {
     "meme": {
-      "dial": 0.5,
-      "status": "HALF",
+      "dial": 0.25,
+      "status": "STAND DOWN",
       "inputs": [
         "liquidity",
         "volatility",
@@ -82,8 +82,8 @@
       ]
     },
     "stocks": {
-      "dial": 0.5,
-      "status": "HALF",
+      "dial": 0.25,
+      "status": "STAND DOWN",
       "inputs": [
         "liquidity",
         "volatility",
@@ -92,7 +92,7 @@
       ]
     },
     "crypto": {
-      "dial": 0.33,
+      "dial": 0.0,
       "status": "STAND DOWN",
       "inputs": [
         "liquidity",
@@ -103,9 +103,9 @@
   },
   "momentum_12_1": {
     "returns": {
-      "BTC": -0.2039,
-      "ETH": -0.2537,
-      "SOL": -0.279
+      "BTC": -0.1618,
+      "ETH": -0.2694,
+      "SOL": -0.3175
     },
     "allocation": {
       "CASH": 1.0
