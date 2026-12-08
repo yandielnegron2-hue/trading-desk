@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-07T23:26:14+00:00",
+  "generated_utc": "2026-12-08T21:37:43+00:00",
   "inputs": {
     "liquidity": {
       "green": false,
@@ -9,70 +9,70 @@
       "degraded": false
     },
     "volatility": {
-      "green": true,
-      "vix": 21.67,
-      "as_of": "2026-12-04",
+      "green": false,
+      "vix": 23.26,
+      "as_of": "2026-12-07",
       "degraded": false
     },
     "credit": {
       "green": false,
-      "hy_oas": 3.55,
-      "chg_4w": 0.13,
-      "as_of": "2026-12-04",
+      "hy_oas": 3.63,
+      "chg_4w": 0.29,
+      "as_of": "2026-12-07",
       "degraded": false
     },
     "btc": {
       "green": false,
-      "close": 47944.46,
-      "sma200": 70563.42,
-      "as_of": "2026-12-07",
+      "close": 47401.78,
+      "sma200": 70420.4,
+      "as_of": "2026-12-08",
       "source": "coingecko"
     },
     "sol": {
       "green": false,
-      "close": 59.53,
-      "sma50": 82.47,
-      "as_of": "2026-12-07",
+      "close": 59.78,
+      "sma50": 81.56,
+      "as_of": "2026-12-08",
       "source": "coingecko"
     },
     "nasdaq": {
       "green": false,
-      "close": 654.41,
-      "sma200": 685.23,
-      "as_of": "2026-12-04",
+      "close": 644.16,
+      "sma200": 685.4,
+      "as_of": "2026-12-07",
       "source": "nasdaq.com"
     }
   },
   "fred": {
     "WALCL": {
       "last_date": "2026-12-02",
-      "age_hours": 143.4,
+      "age_hours": 165.6,
       "degraded": false
     },
     "WTREGEN": {
       "last_date": "2026-12-02",
-      "age_hours": 143.4,
+      "age_hours": 165.6,
       "degraded": false
     },
     "RRPONTSYD": {
-      "last_date": "2026-12-07",
-      "age_hours": 23.4,
+      "last_date": "2026-12-08",
+      "age_hours": 21.6,
       "degraded": false
     },
     "VIXCLS": {
-      "last_date": "2026-12-04",
-      "age_hours": 95.4,
+      "last_date": "2026-12-07",
+      "age_hours": 45.6,
       "degraded": false
     },
     "BAMLH0A0HYM2": {
-      "last_date": "2026-12-04",
-      "age_hours": 95.4,
+      "last_date": "2026-12-07",
+      "age_hours": 45.6,
       "degraded": false
     }
   },
   "dials": {
     "meme": {
-      "dial": 0.25,
+      "dial": 0.0,
       "status": "STAND DOWN",
       "inputs": [
         "liquidity",
@@ -82,7 +82,7 @@
       ]
     },
     "stocks": {
-      "dial": 0.25,
+      "dial": 0.0,
       "status": "STAND DOWN",
       "inputs": [
         "liquidity",
@@ -103,9 +103,9 @@
   },
   "momentum_12_1": {
     "returns": {
-      "BTC": -0.1618,
-      "ETH": -0.2694,
-      "SOL": -0.3175
+      "BTC": -0.1639,
+      "ETH": -0.2839,
+      "SOL": -0.3267
     },
     "allocation": {
       "CASH": 1.0
