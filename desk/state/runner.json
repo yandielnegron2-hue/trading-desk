@@ -1,10 +1,10 @@
 {
- "generated_utc": "2026-12-08T21:43:08+00:00",
- "qqq_close": 644.16,
- "as_of": "2026-12-07",
- "sma200": 685.4,
- "enter_above": 692.26,
- "exit_below": 664.84,
+ "generated_utc": "2026-12-10T00:29:42+00:00",
+ "qqq_close": 649.73,
+ "as_of": "2026-12-08",
+ "sma200": 685.65,
+ "enter_above": 692.5,
+ "exit_below": 665.08,
  "regime": "OUT",
  "reason": "below -3% band",
  "target": "SHY"

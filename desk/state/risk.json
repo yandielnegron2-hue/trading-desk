@@ -1,10 +1,10 @@
 {
- "generated_utc": "2026-12-08T21:43:08+00:00",
+ "generated_utc": "2026-12-10T00:29:42+00:00",
  "kill": null,
  "rules": [
-  "stocks: exit/trim to dial 0.0 (dial 0 = flatten all stock names)",
+  "stocks: exit/trim to dial 0.25 (dial 0 = flatten all stock names)",
   "crypto: exit/trim to dial 0.0 x momentum targets (current target {'CASH': 1.0})",
-  "memes: dial 0.0; exit any meme when 1h volume < 25% of its 24h hourly average (no meme positions held - FOMO not connected)"
+  "memes: dial 0.25; exit any meme when 1h volume < 25% of its 24h hourly average (no meme positions held - FOMO not connected)"
  ],
  "account": {
   "equity": 100000.0,

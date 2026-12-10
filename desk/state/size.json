@@ -1,13 +1,13 @@
 {
- "generated_utc": "2026-12-08T21:43:08+00:00",
+ "generated_utc": "2026-12-10T00:29:42+00:00",
  "dials": {
-  "meme": 0.0,
-  "stocks": 0.0,
+  "meme": 0.25,
+  "stocks": 0.25,
   "crypto": 0.0
  },
  "dial_note": "dial age 0.1h",
  "meme": {
-  "ticket_pct_of_bank": 0.0,
+  "ticket_pct_of_bank": 1.5,
   "bank_usd": null,
   "pick": null,
   "ticket_usd": null,
@@ -21,7 +21,7 @@
   },
   "cash": 0.65,
   "notes": [
-   "STOCKS sleeve 0.0% -> cash (no trusted list: insider screen coverage incomplete, earnings drift null; null = hold)",
+   "STOCKS sleeve 12.5% -> cash (no trusted list: insider screen coverage incomplete, earnings drift null; null = hold)",
    "CRYPTO sleeve 0.0% -> cash (momentum target 100% cash)"
   ],
   "dollars": {

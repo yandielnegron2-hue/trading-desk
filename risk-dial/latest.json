@@ -1,78 +1,78 @@
 {
-  "generated_utc": "2026-12-08T21:37:43+00:00",
+  "generated_utc": "2026-12-10T00:25:17+00:00",
   "inputs": {
     "liquidity": {
       "green": false,
       "net_liq_bn": 5774.2,
       "chg_4w_bn": -16.5,
       "as_of": "2026-12-02",
-      "degraded": false
+      "degraded": true
     },
     "volatility": {
-      "green": false,
-      "vix": 23.26,
-      "as_of": "2026-12-07",
+      "green": true,
+      "vix": 21.83,
+      "as_of": "2026-12-08",
       "degraded": false
     },
     "credit": {
       "green": false,
-      "hy_oas": 3.63,
-      "chg_4w": 0.29,
-      "as_of": "2026-12-07",
+      "hy_oas": 3.6,
+      "chg_4w": 0.3,
+      "as_of": "2026-12-08",
       "degraded": false
     },
     "btc": {
       "green": false,
-      "close": 47401.78,
-      "sma200": 70420.4,
-      "as_of": "2026-12-08",
-      "source": "coingecko"
+      "close": 50086.86,
+      "sma200": 70277.65,
+      "as_of": "2026-12-10",
+      "source": "yahoo"
     },
     "sol": {
       "green": false,
-      "close": 59.78,
-      "sma50": 81.56,
-      "as_of": "2026-12-08",
-      "source": "coingecko"
+      "close": 61.97,
+      "sma50": 80.66,
+      "as_of": "2026-12-10",
+      "source": "yahoo"
     },
     "nasdaq": {
       "green": false,
-      "close": 644.16,
-      "sma200": 685.4,
-      "as_of": "2026-12-07",
+      "close": 649.73,
+      "sma200": 685.65,
+      "as_of": "2026-12-08",
       "source": "nasdaq.com"
     }
   },
   "fred": {
     "WALCL": {
       "last_date": "2026-12-02",
-      "age_hours": 165.6,
-      "degraded": false
+      "age_hours": 192.4,
+      "degraded": true
     },
     "WTREGEN": {
       "last_date": "2026-12-02",
-      "age_hours": 165.6,
-      "degraded": false
+      "age_hours": 192.4,
+      "degraded": true
     },
     "RRPONTSYD": {
-      "last_date": "2026-12-08",
-      "age_hours": 21.6,
+      "last_date": "2026-12-09",
+      "age_hours": 24.4,
       "degraded": false
     },
     "VIXCLS": {
-      "last_date": "2026-12-07",
-      "age_hours": 45.6,
+      "last_date": "2026-12-08",
+      "age_hours": 48.4,
       "degraded": false
     },
     "BAMLH0A0HYM2": {
-      "last_date": "2026-12-07",
-      "age_hours": 45.6,
+      "last_date": "2026-12-08",
+      "age_hours": 48.4,
       "degraded": false
     }
   },
   "dials": {
     "meme": {
-      "dial": 0.0,
+      "dial": 0.25,
       "status": "STAND DOWN",
       "inputs": [
         "liquidity",
@@ -82,7 +82,7 @@
       ]
     },
     "stocks": {
-      "dial": 0.0,
+      "dial": 0.25,
       "status": "STAND DOWN",
       "inputs": [
         "liquidity",
@@ -103,13 +103,16 @@
   },
   "momentum_12_1": {
     "returns": {
-      "BTC": -0.1639,
-      "ETH": -0.2839,
-      "SOL": -0.3267
+      "BTC": -0.1989,
+      "ETH": -0.3584,
+      "SOL": -0.3899
     },
     "allocation": {
       "CASH": 1.0
     }
   },
-  "flags": []
+  "flags": [
+    "WALCL DEGRADED (age 192h > 192h)",
+    "WTREGEN DEGRADED (age 192h > 192h)"
+  ]
 }
