@@ -1,7 +1,14 @@
 {
- "generated_utc": "2026-12-10T00:29:42+00:00",
+ "generated_utc": "2026-12-11T03:02:49+00:00",
  "mode": "DRY-RUN",
  "intents": [
+  {
+   "venue": "FOMO",
+   "side": "buy",
+   "symbol": "\ud83d\udc30\u8d22\u5bcc\u94fe / WBNB",
+   "usd": null,
+   "status": "INTENT ONLY - FOMO not connected, never executed"
+  },
   {
    "venue": "alpaca-paper",
    "symbol": "SHY",

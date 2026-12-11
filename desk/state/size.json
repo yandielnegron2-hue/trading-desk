@@ -1,15 +1,15 @@
 {
- "generated_utc": "2026-12-10T00:29:42+00:00",
+ "generated_utc": "2026-12-11T03:02:49+00:00",
  "dials": {
-  "meme": 0.25,
-  "stocks": 0.25,
-  "crypto": 0.0
+  "meme": 0.5,
+  "stocks": 0.5,
+  "crypto": 0.33
  },
  "dial_note": "dial age 0.1h",
  "meme": {
-  "ticket_pct_of_bank": 1.5,
+  "ticket_pct_of_bank": 3.0,
   "bank_usd": null,
-  "pick": null,
+  "pick": "\ud83d\udc30\u8d22\u5bcc\u94fe / WBNB",
   "ticket_usd": null,
   "note": "MEME_BANK_USD not set (FOMO not connected) - % only"
  },
@@ -21,8 +21,8 @@
   },
   "cash": 0.65,
   "notes": [
-   "STOCKS sleeve 12.5% -> cash (no trusted list: insider screen coverage incomplete, earnings drift null; null = hold)",
-   "CRYPTO sleeve 0.0% -> cash (momentum target 100% cash)"
+   "STOCKS sleeve 25.0% -> cash (no trusted list: insider screen coverage incomplete, earnings drift null; null = hold)",
+   "CRYPTO sleeve 5.0% -> cash (momentum target 100% cash)"
   ],
   "dollars": {
    "SHY": 35000.0
