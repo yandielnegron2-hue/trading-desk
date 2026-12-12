@@ -1,51 +1,17 @@
 {
- "generated_utc": "2026-12-11T03:01:17+00:00",
- "meme_dial": 0.5,
+ "generated_utc": "2026-12-12T03:01:15+00:00",
+ "meme_dial": 0.25,
  "api_calls": 8,
  "pools_seen": 120,
  "oldest_pool_age_h": {
   "solana": 0.0,
-  "bsc": 0.5
+  "bsc": 0.4
  },
  "errors": [
   "bsc p1: curl: (22) The requested URL returned error: 429",
   "bsc p2: curl: (22) The requested URL returned error: 429"
  ],
- "candidates": [
-  {
-   "network": "bsc",
-   "pool": "0x7b8a57ea73dbc6c7c2e803e47baf9aedd692f297",
-   "name": "\ud83d\udc30\u8d22\u5bcc\u94fe / WBNB",
-   "dex": "pancakeswap_v2",
-   "age_h": 0.39,
-   "liquidity_usd": 23191,
-   "vol24_usd": 79462,
-   "mcap_usd": 105985,
-   "mcap_source": "fdv (mcap null)",
-   "h1_buys": 231,
-   "h1_sells": 141,
-   "buyer_growth": 6.0,
-   "txn_growth": 6.0,
-   "url": "https://www.geckoterminal.com/bsc/pools/0x7b8a57ea73dbc6c7c2e803e47baf9aedd692f297"
-  }
- ],
- "handed_on": [
-  {
-   "network": "bsc",
-   "pool": "0x7b8a57ea73dbc6c7c2e803e47baf9aedd692f297",
-   "name": "\ud83d\udc30\u8d22\u5bcc\u94fe / WBNB",
-   "dex": "pancakeswap_v2",
-   "age_h": 0.39,
-   "liquidity_usd": 23191,
-   "vol24_usd": 79462,
-   "mcap_usd": 105985,
-   "mcap_source": "fdv (mcap null)",
-   "h1_buys": 231,
-   "h1_sells": 141,
-   "buyer_growth": 6.0,
-   "txn_growth": 6.0,
-   "url": "https://www.geckoterminal.com/bsc/pools/0x7b8a57ea73dbc6c7c2e803e47baf9aedd692f297"
-  }
- ],
- "note": "handed to judge; coverage limited to the newest ~80 pools per chain (GeckoTerminal new_pools pages 1-4)"
+ "candidates": [],
+ "handed_on": [],
+ "note": "meme dial <0.5 or missing: logged only, nothing handed on; coverage limited to the newest ~80 pools per chain (GeckoTerminal new_pools pages 1-4)"
 }

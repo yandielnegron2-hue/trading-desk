@@ -1,23 +1,8 @@
 {
- "generated_utc": "2026-12-11T03:01:17+00:00",
+ "generated_utc": "2026-12-12T03:01:15+00:00",
  "engine": "PLACEHOLDER rule-based (Jev NOT CONNECTED)",
  "rules": "buyer_growth>=1.5, liquidity>=10% of mcap, 1h buys>sells; best buyer_growth wins",
- "considered": 1,
- "pick": {
-  "network": "bsc",
-  "pool": "0x7b8a57ea73dbc6c7c2e803e47baf9aedd692f297",
-  "name": "\ud83d\udc30\u8d22\u5bcc\u94fe / WBNB",
-  "dex": "pancakeswap_v2",
-  "age_h": 0.39,
-  "liquidity_usd": 23191,
-  "vol24_usd": 79462,
-  "mcap_usd": 105985,
-  "mcap_source": "fdv (mcap null)",
-  "h1_buys": 231,
-  "h1_sells": 141,
-  "buyer_growth": 6.0,
-  "txn_growth": 6.0,
-  "url": "https://www.geckoterminal.com/bsc/pools/0x7b8a57ea73dbc6c7c2e803e47baf9aedd692f297"
- },
- "verdict": "YES"
+ "considered": 0,
+ "pick": null,
+ "verdict": "NO (nothing passed)"
 }

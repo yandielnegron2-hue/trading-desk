@@ -1,0 +1,20 @@
+DESK REPORT 2026-12-11 (all times from logs; dry-run desk, no real money)
+============================================================
+DIAL: meme 0.25, stocks 0.25, crypto 0.33  [dial age 0.1h]
+TOOLS: alpaca_paper=OK (ACTIVE); geckoterminal=OK; sec_edgar=OK; fomo_filterTokens=NOT CONNECTED (no FOMO_FILTER_URL; no public filterTokens endpoint known); quantgpt=NOT CONNECTED; jev=NOT CONNECTED; telegram=OK
+SCAN: 120 new pools seen (8 GeckoTerminal calls), 0 passed filters, 0 handed on. meme dial <0.5 or missing: logged only, nothing handed on; coverage limited to the newest ~80 pools per chain (GeckoTerminal new_pools pages 1-4)
+   scan errors: ['bsc p1: curl: (22) The requested URL returned error: 429', 'bsc p2: curl: (22) The requested URL returned error: 429']
+JUDGE (PLACEHOLDER rule-based (Jev NOT CONNECTED)): NO (nothing passed)
+STOCKS insider buying: ['XRN'] | 2000/20476 Form 4 filings parsed (10%); +400 this run; fills in over successive runs -> PROVISIONAL, not traded until coverage 100%
+STOCKS earnings drift: null (needs QuantGPT) -> hold
+TREND: QQQ 640.57 (2026-12-11) vs 200d 686.11 [in>692.97 out<665.53] -> OUT => SHY (below -3% band)
+SIZE memes: 1.5% of meme bank per ticket; pick=None; ticket $None MEME_BANK_USD not set (FOMO not connected) - % only
+SIZE alpaca: weights {'SHY': 0.35} cash 0.65 | equity: Alpaca paper equity
+   - STOCKS sleeve 12.5% -> cash (no trusted list: insider screen coverage incomplete, earnings drift null; null = hold)
+   - CRYPTO sleeve 5.0% -> cash (momentum target 100% cash)
+RISK: kill=NONE | account: {'equity': 100000.0, 'last_equity': 100000.0, 'day_change_pct': 0.0}
+   - stocks: exit/trim to dial 0.25 (dial 0 = flatten all stock names)
+   - crypto: exit/trim to dial 0.33 x momentum targets (current target {'CASH': 1.0})
+   - memes: dial 0.25; exit any meme when 1h volume < 25% of its 24h hourly average (no meme positions held - FOMO not connected)
+FILLS (DRY-RUN):
+   - {'venue': 'alpaca-paper', 'symbol': 'SHY', 'target_weight': 0.35, 'side': 'buy', 'notional': 35000.0, 'status': 'DRY-RUN intent'}

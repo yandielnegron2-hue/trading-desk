@@ -1,9 +1,9 @@
 {
- "generated_utc": "2026-12-11T03:02:47+00:00",
+ "generated_utc": "2026-12-12T03:04:15+00:00",
  "insider_buying": {
   "source": "SEC EDGAR Form 4 (daily index + raw filings)",
   "rule": ">=3 distinct insiders, code P, >$500k, last 30 days",
-  "coverage": "1600/22198 Form 4 filings parsed (7%); +400 this run; fills in over successive runs",
+  "coverage": "2000/20476 Form 4 filings parsed (10%); +400 this run; fills in over successive runs",
   "complete": false,
   "list": [
    {
@@ -18,6 +18,7 @@
   "reason": "needs QuantGPT"
  },
  "errors": [
+  "index 2026-12-11: curl: (22) The requested URL returned error: 403",
   "index 2026-12-10: curl: (22) The requested URL returned error: 403",
   "index 2026-12-09: curl: (22) The requested URL returned error: 403",
   "index 2026-12-08: curl: (22) The requested URL returned error: 403",
