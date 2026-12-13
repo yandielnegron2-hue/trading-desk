@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-12T02:56:39+00:00",
+  "generated_utc": "2026-12-13T01:38:40+00:00",
   "inputs": {
     "liquidity": {
       "green": true,
@@ -23,16 +23,16 @@
     },
     "btc": {
       "green": false,
-      "close": 47382.04,
-      "sma200": 69845.15,
-      "as_of": "2026-12-12",
+      "close": 47810.8,
+      "sma200": 69713.68,
+      "as_of": "2026-12-13",
       "source": "coingecko"
     },
     "sol": {
       "green": false,
-      "close": 57.51,
-      "sma50": 77.87,
-      "as_of": "2026-12-12",
+      "close": 57.33,
+      "sma50": 76.96,
+      "as_of": "2026-12-13",
       "source": "coingecko"
     },
     "nasdaq": {
@@ -46,27 +46,27 @@
   "fred": {
     "WALCL": {
       "last_date": "2026-12-09",
-      "age_hours": 74.9,
+      "age_hours": 97.6,
       "degraded": false
     },
     "WTREGEN": {
       "last_date": "2026-12-09",
-      "age_hours": 74.9,
+      "age_hours": 97.6,
       "degraded": false
     },
     "RRPONTSYD": {
       "last_date": "2026-12-11",
-      "age_hours": 26.9,
+      "age_hours": 49.6,
       "degraded": false
     },
     "VIXCLS": {
       "last_date": "2026-12-10",
-      "age_hours": 50.9,
+      "age_hours": 73.6,
       "degraded": false
     },
     "BAMLH0A0HYM2": {
       "last_date": "2026-12-10",
-      "age_hours": 50.9,
+      "age_hours": 73.6,
       "degraded": false
     }
   },
@@ -103,9 +103,9 @@
   },
   "momentum_12_1": {
     "returns": {
-      "BTC": -0.1804,
-      "ETH": -0.3341,
-      "SOL": -0.3708
+      "BTC": -0.2092,
+      "ETH": -0.3524,
+      "SOL": -0.387
     },
     "allocation": {
       "CASH": 1.0
