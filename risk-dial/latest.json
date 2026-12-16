@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-16T04:35:04+00:00",
+  "generated_utc": "2026-12-16T19:42:26+00:00",
   "inputs": {
     "liquidity": {
       "green": true,
@@ -10,63 +10,63 @@
     },
     "volatility": {
       "green": false,
-      "vix": 24.61,
-      "as_of": "2026-12-14",
+      "vix": 25.4,
+      "as_of": "2026-12-15",
       "degraded": false
     },
     "credit": {
       "green": false,
-      "hy_oas": 3.85,
-      "chg_4w": 0.51,
-      "as_of": "2026-12-14",
+      "hy_oas": 3.91,
+      "chg_4w": 0.48,
+      "as_of": "2026-12-15",
       "degraded": false
     },
     "btc": {
       "green": false,
-      "close": 45003.62,
-      "sma200": 69282.48,
+      "close": 43566.27,
+      "sma200": 69275.3,
       "as_of": "2026-12-16",
       "source": "coingecko"
     },
     "sol": {
       "green": false,
-      "close": 55.87,
-      "sma50": 74.23,
+      "close": 53.62,
+      "sma50": 74.19,
       "as_of": "2026-12-16",
       "source": "coingecko"
     },
     "nasdaq": {
       "green": false,
-      "close": 626.53,
-      "sma200": 686.33,
-      "as_of": "2026-12-15",
-      "source": "nasdaq.com"
+      "close": 638.57,
+      "sma200": 686.51,
+      "as_of": "2026-12-16",
+      "source": "yahoo"
     }
   },
   "fred": {
     "WALCL": {
       "last_date": "2026-12-09",
-      "age_hours": 172.6,
+      "age_hours": 187.7,
       "degraded": false
     },
     "WTREGEN": {
       "last_date": "2026-12-09",
-      "age_hours": 172.6,
+      "age_hours": 187.7,
       "degraded": false
     },
     "RRPONTSYD": {
-      "last_date": "2026-12-15",
-      "age_hours": 28.6,
+      "last_date": "2026-12-16",
+      "age_hours": 19.7,
       "degraded": false
     },
     "VIXCLS": {
-      "last_date": "2026-12-14",
-      "age_hours": 52.6,
+      "last_date": "2026-12-15",
+      "age_hours": 43.7,
       "degraded": false
     },
     "BAMLH0A0HYM2": {
-      "last_date": "2026-12-14",
-      "age_hours": 52.6,
+      "last_date": "2026-12-15",
+      "age_hours": 43.7,
       "degraded": false
     }
   },
