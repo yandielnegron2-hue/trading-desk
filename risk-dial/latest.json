@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-15T07:09:26+00:00",
+  "generated_utc": "2026-12-16T04:35:04+00:00",
   "inputs": {
     "liquidity": {
       "green": true,
@@ -10,64 +10,64 @@
     },
     "volatility": {
       "green": false,
-      "vix": 23.25,
-      "as_of": "2026-12-11",
-      "degraded": true
+      "vix": 24.61,
+      "as_of": "2026-12-14",
+      "degraded": false
     },
     "credit": {
       "green": false,
-      "hy_oas": 3.8,
-      "chg_4w": 0.57,
-      "as_of": "2026-12-11",
-      "degraded": true
+      "hy_oas": 3.85,
+      "chg_4w": 0.51,
+      "as_of": "2026-12-14",
+      "degraded": false
     },
     "btc": {
       "green": false,
-      "close": 44106.8,
-      "sma200": 69425.84,
-      "as_of": "2026-12-15",
+      "close": 45003.62,
+      "sma200": 69282.48,
+      "as_of": "2026-12-16",
       "source": "coingecko"
     },
     "sol": {
       "green": false,
-      "close": 55.21,
-      "sma50": 75.15,
-      "as_of": "2026-12-15",
+      "close": 55.87,
+      "sma50": 74.23,
+      "as_of": "2026-12-16",
       "source": "coingecko"
     },
     "nasdaq": {
       "green": false,
-      "close": 631.8,
-      "sma200": 686.23,
-      "as_of": "2026-12-14",
+      "close": 626.53,
+      "sma200": 686.33,
+      "as_of": "2026-12-15",
       "source": "nasdaq.com"
     }
   },
   "fred": {
     "WALCL": {
       "last_date": "2026-12-09",
-      "age_hours": 151.2,
+      "age_hours": 172.6,
       "degraded": false
     },
     "WTREGEN": {
       "last_date": "2026-12-09",
-      "age_hours": 151.2,
+      "age_hours": 172.6,
       "degraded": false
     },
     "RRPONTSYD": {
-      "last_date": "2026-12-14",
-      "age_hours": 31.2,
+      "last_date": "2026-12-15",
+      "age_hours": 28.6,
       "degraded": false
     },
     "VIXCLS": {
-      "last_date": "2026-12-11",
-      "age_hours": 103.2,
-      "degraded": true
+      "last_date": "2026-12-14",
+      "age_hours": 52.6,
+      "degraded": false
     },
     "BAMLH0A0HYM2": {
-      "last_date": "2026-12-11",
-      "age_hours": 103.2,
-      "degraded": true
+      "last_date": "2026-12-14",
+      "age_hours": 52.6,
+      "degraded": false
     }
   },
   "dials": {
@@ -103,16 +103,13 @@
   },
   "momentum_12_1": {
     "returns": {
-      "BTC": -0.258,
-      "ETH": -0.4033,
-      "SOL": -0.45
+      "BTC": -0.2555,
+      "ETH": -0.3798,
+      "SOL": -0.4368
     },
     "allocation": {
       "CASH": 1.0
     }
   },
-  "flags": [
-    "VIXCLS DEGRADED (age 103h > 96h)",
-    "BAMLH0A0HYM2 DEGRADED (age 103h > 96h)"
-  ]
+  "flags": []
 }
