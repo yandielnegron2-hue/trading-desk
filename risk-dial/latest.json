@@ -1,78 +1,75 @@
 {
-  "generated_utc": "2026-12-16T19:42:26+00:00",
+  "generated_utc": "2026-12-17T16:08:37+00:00",
   "inputs": {
     "liquidity": {
-      "green": true,
+      "green": false,
       "net_liq_bn": 5875.3,
       "chg_4w_bn": 31.0,
       "as_of": "2026-12-09",
-      "degraded": false
+      "degraded": true
     },
     "volatility": {
       "green": false,
-      "vix": 25.4,
-      "as_of": "2026-12-15",
+      "vix": 23.77,
+      "as_of": "2026-12-16",
       "degraded": false
     },
     "credit": {
       "green": false,
-      "hy_oas": 3.91,
-      "chg_4w": 0.48,
-      "as_of": "2026-12-15",
+      "hy_oas": 3.89,
+      "chg_4w": 0.42,
+      "as_of": "2026-12-16",
       "degraded": false
     },
     "btc": {
       "green": false,
-      "close": 43566.27,
-      "sma200": 69275.3,
-      "as_of": "2026-12-16",
+      "close": 45498.29,
+      "sma200": 69136.95,
+      "as_of": "2026-12-17",
       "source": "coingecko"
     },
     "sol": {
       "green": false,
-      "close": 53.62,
-      "sma50": 74.19,
-      "as_of": "2026-12-16",
+      "close": 57.1,
+      "sma50": 73.29,
+      "as_of": "2026-12-17",
       "source": "coingecko"
     },
     "nasdaq": {
       "green": false,
-      "close": 638.57,
-      "sma200": 686.51,
-      "as_of": "2026-12-16",
-      "source": "yahoo"
+      "error": "yahoo:curl: (22) The requested URL returned error: 429; stooq:'Date'; nasdaq:curl: (28) Operation timed out after 30002 milliseconds with 0 bytes received"
     }
   },
   "fred": {
     "WALCL": {
       "last_date": "2026-12-09",
-      "age_hours": 187.7,
-      "degraded": false
+      "age_hours": 208.1,
+      "degraded": true
     },
     "WTREGEN": {
       "last_date": "2026-12-09",
-      "age_hours": 187.7,
-      "degraded": false
+      "age_hours": 208.1,
+      "degraded": true
     },
     "RRPONTSYD": {
       "last_date": "2026-12-16",
-      "age_hours": 19.7,
+      "age_hours": 40.1,
       "degraded": false
     },
     "VIXCLS": {
-      "last_date": "2026-12-15",
-      "age_hours": 43.7,
+      "last_date": "2026-12-16",
+      "age_hours": 40.1,
       "degraded": false
     },
     "BAMLH0A0HYM2": {
-      "last_date": "2026-12-15",
-      "age_hours": 43.7,
+      "last_date": "2026-12-16",
+      "age_hours": 40.1,
       "degraded": false
     }
   },
   "dials": {
     "meme": {
-      "dial": 0.25,
+      "dial": 0.0,
       "status": "STAND DOWN",
       "inputs": [
         "liquidity",
@@ -82,7 +79,7 @@
       ]
     },
     "stocks": {
-      "dial": 0.25,
+      "dial": 0.0,
       "status": "STAND DOWN",
       "inputs": [
         "liquidity",
@@ -92,7 +89,7 @@
       ]
     },
     "crypto": {
-      "dial": 0.33,
+      "dial": 0.0,
       "status": "STAND DOWN",
       "inputs": [
         "liquidity",
@@ -103,13 +100,17 @@
   },
   "momentum_12_1": {
     "returns": {
-      "BTC": -0.2555,
-      "ETH": -0.3798,
-      "SOL": -0.4368
+      "BTC": -0.2478,
+      "ETH": -0.3576,
+      "SOL": -0.4194
     },
     "allocation": {
       "CASH": 1.0
     }
   },
-  "flags": []
+  "flags": [
+    "WALCL DEGRADED (age 208h > 192h)",
+    "WTREGEN DEGRADED (age 208h > 192h)",
+    "QQQ FETCH FAILED: yahoo:curl: (22) The requested URL returned error: 429; stooq:'Date'; nasdaq:curl: (28) Operation timed out after 30002 milliseconds with 0 bytes received"
+  ]
 }

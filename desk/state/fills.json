@@ -1,15 +1,6 @@
 {
- "generated_utc": "2026-12-16T19:48:28+00:00",
+ "generated_utc": "2026-12-17T16:18:40+00:00",
  "mode": "DRY-RUN",
- "intents": [
-  {
-   "venue": "alpaca-paper",
-   "symbol": "SHY",
-   "target_weight": 0.35,
-   "side": "buy",
-   "notional": 35000.0,
-   "status": "DRY-RUN intent"
-  }
- ],
+ "intents": [],
  "note": "paper trading needs ALPACA_KEY+ALPACA_SECRET AND DESK_PAPER_TRADE=1; live endpoint is hard-refused"
 }

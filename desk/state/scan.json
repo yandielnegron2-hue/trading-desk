@@ -1,15 +1,15 @@
 {
- "generated_utc": "2026-12-16T19:46:20+00:00",
- "meme_dial": 0.25,
+ "generated_utc": "2026-12-17T16:15:28+00:00",
+ "meme_dial": 0.0,
  "api_calls": 8,
  "pools_seen": 120,
  "oldest_pool_age_h": {
-  "solana": 0.0,
-  "bsc": 0.5
+  "solana": 0.1,
+  "bsc": 0.3
  },
  "errors": [
   "bsc p1: curl: (22) The requested URL returned error: 429",
-  "bsc p3: curl: (22) The requested URL returned error: 429"
+  "bsc p4: curl: (22) The requested URL returned error: 429"
  ],
  "candidates": [],
  "handed_on": [],
