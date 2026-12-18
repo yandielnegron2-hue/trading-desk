@@ -1,0 +1,22 @@
+DESK REPORT 2026-12-18 (all times from logs; dry-run desk, no real money)
+============================================================
+DIAL: meme 0.5, stocks 0.5, crypto 0.33  [dial age 0.3h]
+TOOLS: alpaca_paper=OK (ACTIVE); geckoterminal=OK; sec_edgar=OK; fomo_filterTokens=NOT CONNECTED (no FOMO_FILTER_URL; no public filterTokens endpoint known); quantgpt=NOT CONNECTED; jev=NOT CONNECTED; telegram=OK
+SCAN: 140 new pools seen (8 GeckoTerminal calls), 1 passed filters, 1 handed on. handed to judge; coverage limited to the newest ~80 pools per chain (GeckoTerminal new_pools pages 1-4)
+   - RV / WBNB [bsc] age 0.4h liq $70,763 vol24 $412,447 mcap $260,295 buyer growth 6.0x
+   scan errors: ['bsc p3: curl: (22) The requested URL returned error: 429']
+JUDGE (PLACEHOLDER rule-based (Jev NOT CONNECTED)): YES -> RV / WBNB
+STOCKS insider buying: ['XRN', 'CAPL', 'GPRE'] | 4799/27144 Form 4 filings parsed (18%); +400 this run; fills in over successive runs -> PROVISIONAL, not traded until coverage 100%
+STOCKS earnings drift: null (needs QuantGPT) -> hold
+TREND: QQQ None (None) vs 200d None [in>None out<None] -> OUT => None (QQQ data unavailable: curl: (28) Operation timed out after 30002 milliseconds with 0 bytes received)
+SIZE memes: 3.0% of meme bank per ticket; pick=RV / WBNB; ticket $None MEME_BANK_USD not set (FOMO not connected) - % only
+SIZE alpaca: weights {} cash 1 | equity: Alpaca paper equity
+   - STOCKS sleeve 25.0% -> cash (no trusted list: insider screen coverage incomplete, earnings drift null; null = hold)
+   - CRYPTO sleeve 5.0% -> cash (momentum target 100% cash)
+   - TREND 35% -> cash (runner had no data)
+RISK: kill=NONE | account: {'equity': 100000.0, 'last_equity': 100000.0, 'day_change_pct': 0.0}
+   - stocks: exit/trim to dial 0.5 (dial 0 = flatten all stock names)
+   - crypto: exit/trim to dial 0.33 x momentum targets (current target {'CASH': 1.0})
+   - memes: dial 0.5; exit any meme when 1h volume < 25% of its 24h hourly average (no meme positions held - FOMO not connected)
+FILLS (DRY-RUN):
+   - {'venue': 'FOMO', 'side': 'buy', 'symbol': 'RV / WBNB', 'usd': None, 'status': 'INTENT ONLY - FOMO not connected, never executed'}

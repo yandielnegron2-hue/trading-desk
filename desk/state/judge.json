@@ -1,8 +1,23 @@
 {
- "generated_utc": "2026-12-17T16:15:28+00:00",
+ "generated_utc": "2026-12-18T16:14:43+00:00",
  "engine": "PLACEHOLDER rule-based (Jev NOT CONNECTED)",
  "rules": "buyer_growth>=1.5, liquidity>=10% of mcap, 1h buys>sells; best buyer_growth wins",
- "considered": 0,
- "pick": null,
- "verdict": "NO (nothing passed)"
+ "considered": 1,
+ "pick": {
+  "network": "bsc",
+  "pool": "0x46b27e22f715d1003bf54167e646abdff958dc44",
+  "name": "RV / WBNB",
+  "dex": "pancakeswap_v2",
+  "age_h": 0.4,
+  "liquidity_usd": 70763,
+  "vol24_usd": 412447,
+  "mcap_usd": 260295,
+  "mcap_source": "fdv (mcap null)",
+  "h1_buys": 460,
+  "h1_sells": 248,
+  "buyer_growth": 6.0,
+  "txn_growth": 6.0,
+  "url": "https://www.geckoterminal.com/bsc/pools/0x46b27e22f715d1003bf54167e646abdff958dc44"
+ },
+ "verdict": "YES"
 }

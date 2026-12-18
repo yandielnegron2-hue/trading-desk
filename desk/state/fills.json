@@ -1,6 +1,14 @@
 {
- "generated_utc": "2026-12-17T16:18:40+00:00",
+ "generated_utc": "2026-12-18T16:17:42+00:00",
  "mode": "DRY-RUN",
- "intents": [],
+ "intents": [
+  {
+   "venue": "FOMO",
+   "side": "buy",
+   "symbol": "RV / WBNB",
+   "usd": null,
+   "status": "INTENT ONLY - FOMO not connected, never executed"
+  }
+ ],
  "note": "paper trading needs ALPACA_KEY+ALPACA_SECRET AND DESK_PAPER_TRADE=1; live endpoint is hard-refused"
 }

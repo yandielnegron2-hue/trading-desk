@@ -1,9 +1,9 @@
 {
- "generated_utc": "2026-12-17T16:16:57+00:00",
+ "generated_utc": "2026-12-18T16:16:00+00:00",
  "insider_buying": {
   "source": "SEC EDGAR Form 4 (daily index + raw filings)",
   "rule": ">=3 distinct insiders, code P, >$500k, last 30 days",
-  "coverage": "4399/26521 Form 4 filings parsed (17%); +400 this run; fills in over successive runs",
+  "coverage": "4799/27144 Form 4 filings parsed (18%); +400 this run; fills in over successive runs",
   "complete": false,
   "list": [
    {
