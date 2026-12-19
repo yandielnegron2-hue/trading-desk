@@ -1,76 +1,62 @@
 {
-  "generated_utc": "2026-12-18T15:58:43+00:00",
+  "generated_utc": "2026-12-19T15:14:33+00:00",
   "inputs": {
     "liquidity": {
-      "green": true,
-      "net_liq_bn": 5890.1,
-      "chg_4w_bn": 65.6,
-      "as_of": "2026-12-16",
-      "degraded": false
+      "green": false,
+      "error": "'NoneType' object is not subscriptable"
     },
     "volatility": {
-      "green": true,
-      "vix": 20.38,
-      "as_of": "2026-12-17",
-      "degraded": false
+      "green": false,
+      "error": "'NoneType' object is not subscriptable"
     },
     "credit": {
       "green": false,
-      "hy_oas": 3.89,
-      "chg_4w": 0.42,
-      "as_of": "2026-12-16",
-      "degraded": false
+      "error": "'NoneType' object is not subscriptable"
     },
     "btc": {
       "green": false,
-      "close": 45324.21,
-      "sma200": 69003.35,
-      "as_of": "2026-12-18",
+      "close": 47280.53,
+      "sma200": 68908.07,
+      "as_of": "2026-12-19",
       "source": "coingecko"
     },
     "sol": {
       "green": false,
-      "close": 56.12,
-      "sma50": 72.48,
-      "as_of": "2026-12-18",
+      "close": 60.37,
+      "sma50": 71.8,
+      "as_of": "2026-12-19",
       "source": "coingecko"
     },
     "nasdaq": {
       "green": false,
-      "error": "yahoo:curl: (22) The requested URL returned error: 429; stooq:curl: (28) Connection timed out after 30002 milliseconds; nasdaq:curl: (28) Operation timed out after 30003 milliseconds with 0 bytes received"
+      "error": "yahoo:curl: (22) The requested URL returned error: 429; stooq:'Date'; nasdaq:curl: (28) Operation timed out after 30001 milliseconds with 0 bytes received"
     }
   },
   "fred": {
     "WALCL": {
       "last_date": "2026-12-16",
-      "age_hours": 64.0,
+      "age_hours": 87.2,
       "degraded": false
     },
     "WTREGEN": {
       "last_date": "2026-12-16",
-      "age_hours": 64.0,
+      "age_hours": 87.2,
       "degraded": false
     },
     "RRPONTSYD": {
-      "last_date": "2026-12-17",
-      "age_hours": 40.0,
-      "degraded": false
+      "error": "fetch failed"
     },
     "VIXCLS": {
-      "last_date": "2026-12-17",
-      "age_hours": 40.0,
-      "degraded": false
+      "error": "fetch failed"
     },
     "BAMLH0A0HYM2": {
-      "last_date": "2026-12-16",
-      "age_hours": 64.0,
-      "degraded": false
+      "error": "fetch failed"
     }
   },
   "dials": {
     "meme": {
-      "dial": 0.5,
-      "status": "HALF",
+      "dial": 0.0,
+      "status": "STAND DOWN",
       "inputs": [
         "liquidity",
         "volatility",
@@ -79,8 +65,8 @@
       ]
     },
     "stocks": {
-      "dial": 0.5,
-      "status": "HALF",
+      "dial": 0.0,
+      "status": "STAND DOWN",
       "inputs": [
         "liquidity",
         "volatility",
@@ -89,7 +75,7 @@
       ]
     },
     "crypto": {
-      "dial": 0.33,
+      "dial": 0.0,
       "status": "STAND DOWN",
       "inputs": [
         "liquidity",
@@ -100,15 +86,19 @@
   },
   "momentum_12_1": {
     "returns": {
-      "BTC": -0.2406,
-      "ETH": -0.3551,
-      "SOL": -0.3715
+      "BTC": -0.2849,
+      "ETH": -0.4039,
+      "SOL": -0.4171
     },
     "allocation": {
       "CASH": 1.0
     }
   },
   "flags": [
-    "QQQ FETCH FAILED: yahoo:curl: (22) The requested URL returned error: 429; stooq:curl: (28) Connection timed out after 30002 milliseconds; nasdaq:curl: (28) Operation timed out after 30003 milliseconds with 0 bytes received"
+    "RRPONTSYD FETCH FAILED: curl: (22) The requested URL returned error: 403",
+    "VIXCLS FETCH FAILED: curl: (22) The requested URL returned error: 403",
+    "BAMLH0A0HYM2 FETCH FAILED: curl: (22) The requested URL returned error: 403",
+    "liquidity FAILED: 'NoneType' object is not subscriptable",
+    "QQQ FETCH FAILED: yahoo:curl: (22) The requested URL returned error: 429; stooq:'Date'; nasdaq:curl: (28) Operation timed out after 30001 milliseconds with 0 bytes received"
   ]
 }
