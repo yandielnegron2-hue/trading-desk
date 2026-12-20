@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-19T15:27:45+00:00",
+ "generated_utc": "2026-12-20T15:40:29+00:00",
  "mode": "DRY-RUN",
  "intents": [],
  "note": "paper trading needs ALPACA_KEY+ALPACA_SECRET AND DESK_PAPER_TRADE=1; live endpoint is hard-refused"
