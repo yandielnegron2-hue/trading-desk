@@ -1,13 +1,15 @@
 {
-  "generated_utc": "2026-12-20T15:28:06+00:00",
+  "generated_utc": "2026-12-21T19:35:38+00:00",
   "inputs": {
     "liquidity": {
       "green": false,
       "error": "'NoneType' object is not subscriptable"
     },
     "volatility": {
-      "green": false,
-      "error": "'NoneType' object is not subscriptable"
+      "green": true,
+      "vix": 17.39,
+      "as_of": "2026-12-18",
+      "degraded": false
     },
     "credit": {
       "green": false,
@@ -15,16 +17,16 @@
     },
     "btc": {
       "green": false,
-      "close": 46311.74,
-      "sma200": 68818.21,
-      "as_of": "2026-12-20",
+      "close": 44740.08,
+      "sma200": 68723.38,
+      "as_of": "2026-12-21",
       "source": "coingecko"
     },
     "sol": {
       "green": false,
-      "close": 59.95,
-      "sma50": 71.09,
-      "as_of": "2026-12-20",
+      "close": 57.15,
+      "sma50": 70.33,
+      "as_of": "2026-12-21",
       "source": "coingecko"
     },
     "nasdaq": {
@@ -34,20 +36,18 @@
   },
   "fred": {
     "WALCL": {
-      "last_date": "2026-12-16",
-      "age_hours": 111.5,
-      "degraded": false
+      "error": "fetch failed"
     },
     "WTREGEN": {
-      "last_date": "2026-12-16",
-      "age_hours": 111.5,
-      "degraded": false
+      "error": "fetch failed"
     },
     "RRPONTSYD": {
       "error": "fetch failed"
     },
     "VIXCLS": {
-      "error": "fetch failed"
+      "last_date": "2026-12-18",
+      "age_hours": 91.6,
+      "degraded": false
     },
     "BAMLH0A0HYM2": {
       "error": "fetch failed"
@@ -55,7 +55,7 @@
   },
   "dials": {
     "meme": {
-      "dial": 0.0,
+      "dial": 0.25,
       "status": "STAND DOWN",
       "inputs": [
         "liquidity",
@@ -65,7 +65,7 @@
       ]
     },
     "stocks": {
-      "dial": 0.0,
+      "dial": 0.25,
       "status": "STAND DOWN",
       "inputs": [
         "liquidity",
@@ -86,17 +86,18 @@
   },
   "momentum_12_1": {
     "returns": {
-      "BTC": -0.2991,
-      "ETH": -0.4103,
-      "SOL": -0.4191
+      "BTC": -0.3367,
+      "ETH": -0.4609,
+      "SOL": -0.4544
     },
     "allocation": {
       "CASH": 1.0
     }
   },
   "flags": [
+    "WALCL FETCH FAILED: curl: (22) The requested URL returned error: 403",
+    "WTREGEN FETCH FAILED: curl: (22) The requested URL returned error: 403",
     "RRPONTSYD FETCH FAILED: curl: (22) The requested URL returned error: 403",
-    "VIXCLS FETCH FAILED: curl: (22) The requested URL returned error: 403",
     "BAMLH0A0HYM2 FETCH FAILED: curl: (22) The requested URL returned error: 403",
     "liquidity FAILED: 'NoneType' object is not subscriptable",
     "QQQ FETCH FAILED: yahoo:curl: (22) The requested URL returned error: 429; stooq:'Date'; nasdaq:curl: (28) Operation timed out after 30001 milliseconds with 0 bytes received"
