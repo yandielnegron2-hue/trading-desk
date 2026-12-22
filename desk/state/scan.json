@@ -1,16 +1,17 @@
 {
- "generated_utc": "2026-12-21T19:45:32+00:00",
- "meme_dial": 0.25,
+ "generated_utc": "2026-12-22T17:21:26+00:00",
+ "meme_dial": 0.5,
  "api_calls": 8,
- "pools_seen": 140,
+ "pools_seen": 120,
  "oldest_pool_age_h": {
   "solana": 0.0,
-  "bsc": 0.4
+  "bsc": 0.5
  },
  "errors": [
-  "bsc p2: curl: (22) The requested URL returned error: 429"
+  "bsc p1: curl: (22) The requested URL returned error: 429",
+  "bsc p4: curl: (22) The requested URL returned error: 429"
  ],
  "candidates": [],
  "handed_on": [],
- "note": "meme dial <0.5 or missing: logged only, nothing handed on; coverage limited to the newest ~80 pools per chain (GeckoTerminal new_pools pages 1-4)"
+ "note": "handed to judge; coverage limited to the newest ~80 pools per chain (GeckoTerminal new_pools pages 1-4)"
 }
