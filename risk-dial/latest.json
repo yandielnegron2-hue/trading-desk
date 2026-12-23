@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-22T17:17:54+00:00",
+  "generated_utc": "2026-12-23T16:55:38+00:00",
   "inputs": {
     "liquidity": {
       "green": true,
@@ -10,63 +10,60 @@
     },
     "volatility": {
       "green": true,
-      "vix": 17.0,
-      "as_of": "2026-12-21",
+      "vix": 17.35,
+      "as_of": "2026-12-22",
       "degraded": false
     },
     "credit": {
       "green": true,
-      "hy_oas": 3.57,
-      "chg_4w": -0.06,
-      "as_of": "2026-12-21",
+      "hy_oas": 3.58,
+      "chg_4w": -0.14,
+      "as_of": "2026-12-22",
       "degraded": false
     },
     "btc": {
       "green": false,
-      "close": 45132.34,
-      "sma200": 68645.52,
-      "as_of": "2026-12-22",
+      "close": 46833.33,
+      "sma200": 68589.86,
+      "as_of": "2026-12-23",
       "source": "coingecko"
     },
     "sol": {
       "green": false,
-      "close": 57.27,
-      "sma50": 69.66,
-      "as_of": "2026-12-22",
+      "close": 58.69,
+      "sma50": 69.04,
+      "as_of": "2026-12-23",
       "source": "coingecko"
     },
     "nasdaq": {
       "green": false,
-      "close": 664.42,
-      "sma200": 687.82,
-      "as_of": "2026-12-22",
-      "source": "yahoo"
+      "error": "yahoo:curl: (22) The requested URL returned error: 429; stooq:'Date'; nasdaq:curl: (28) Operation timed out after 30001 milliseconds with 0 bytes received"
     }
   },
   "fred": {
     "WALCL": {
       "last_date": "2026-12-16",
-      "age_hours": 161.3,
+      "age_hours": 184.9,
       "degraded": false
     },
     "WTREGEN": {
       "last_date": "2026-12-16",
-      "age_hours": 161.3,
+      "age_hours": 184.9,
       "degraded": false
     },
     "RRPONTSYD": {
-      "last_date": "2026-12-21",
-      "age_hours": 41.3,
+      "last_date": "2026-12-22",
+      "age_hours": 40.9,
       "degraded": false
     },
     "VIXCLS": {
-      "last_date": "2026-12-21",
-      "age_hours": 41.3,
+      "last_date": "2026-12-22",
+      "age_hours": 40.9,
       "degraded": false
     },
     "BAMLH0A0HYM2": {
-      "last_date": "2026-12-21",
-      "age_hours": 41.3,
+      "last_date": "2026-12-22",
+      "age_hours": 40.9,
       "degraded": false
     }
   },
@@ -103,13 +100,15 @@
   },
   "momentum_12_1": {
     "returns": {
-      "BTC": -0.3206,
-      "ETH": -0.4401,
-      "SOL": -0.4421
+      "BTC": -0.3009,
+      "ETH": -0.4194,
+      "SOL": -0.4307
     },
     "allocation": {
       "CASH": 1.0
     }
   },
-  "flags": []
+  "flags": [
+    "QQQ FETCH FAILED: yahoo:curl: (22) The requested URL returned error: 429; stooq:'Date'; nasdaq:curl: (28) Operation timed out after 30001 milliseconds with 0 bytes received"
+  ]
 }

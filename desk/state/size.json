@@ -1,11 +1,11 @@
 {
- "generated_utc": "2026-12-22T17:24:36+00:00",
+ "generated_utc": "2026-12-23T17:05:14+00:00",
  "dials": {
   "meme": 0.5,
   "stocks": 0.75,
   "crypto": 0.66
  },
- "dial_note": "dial age 0.1h",
+ "dial_note": "dial age 0.2h",
  "meme": {
   "ticket_pct_of_bank": 3.0,
   "bank_usd": null,
