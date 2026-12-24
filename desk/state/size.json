@@ -1,13 +1,13 @@
 {
- "generated_utc": "2026-12-23T17:05:14+00:00",
+ "generated_utc": "2026-12-24T17:04:00+00:00",
  "dials": {
-  "meme": 0.5,
-  "stocks": 0.75,
-  "crypto": 0.66
+  "meme": 0.25,
+  "stocks": 0.5,
+  "crypto": 0.33
  },
  "dial_note": "dial age 0.2h",
  "meme": {
-  "ticket_pct_of_bank": 3.0,
+  "ticket_pct_of_bank": 1.5,
   "bank_usd": null,
   "pick": null,
   "ticket_usd": null,
@@ -19,8 +19,8 @@
   "weights": {},
   "cash": 1,
   "notes": [
-   "STOCKS sleeve 37.5% -> cash (no trusted list: insider screen coverage incomplete, earnings drift null; null = hold)",
-   "CRYPTO sleeve 9.9% -> cash (momentum target 100% cash)",
+   "STOCKS sleeve 25.0% -> cash (no trusted list: insider screen coverage incomplete, earnings drift null; null = hold)",
+   "CRYPTO sleeve 5.0% -> cash (momentum target 100% cash)",
    "TREND 35% -> cash (runner had no data)"
   ],
   "dollars": {}
