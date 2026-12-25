@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-24T17:00:26+00:00",
+ "generated_utc": "2026-12-25T17:01:42+00:00",
  "meme_dial": 0.25,
  "api_calls": 8,
  "pools_seen": 140,
@@ -8,7 +8,7 @@
   "bsc": 0.5
  },
  "errors": [
-  "bsc p1: curl: (22) The requested URL returned error: 429"
+  "bsc p3: curl: (22) The requested URL returned error: 429"
  ],
  "candidates": [],
  "handed_on": [],
