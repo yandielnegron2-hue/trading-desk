@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-25T16:55:31+00:00",
+  "generated_utc": "2026-12-26T15:57:30+00:00",
   "inputs": {
     "liquidity": {
       "green": false,
@@ -23,47 +23,47 @@
     },
     "btc": {
       "green": false,
-      "close": 49416.54,
-      "sma200": 68452.1,
-      "as_of": "2026-12-25",
+      "close": 49334.23,
+      "sma200": 68392.64,
+      "as_of": "2026-12-26",
       "source": "coingecko"
     },
     "sol": {
       "green": false,
-      "close": 60.92,
-      "sma50": 67.79,
-      "as_of": "2026-12-25",
+      "close": 60.02,
+      "sma50": 67.2,
+      "as_of": "2026-12-26",
       "source": "coingecko"
     },
     "nasdaq": {
       "green": false,
-      "error": "yahoo:curl: (22) The requested URL returned error: 429; stooq:'Date'; nasdaq:curl: (28) Operation timed out after 30002 milliseconds with 0 bytes received"
+      "error": "yahoo:curl: (22) The requested URL returned error: 429; stooq:'Date'; nasdaq:curl: (28) Operation timed out after 30000 milliseconds with 0 bytes received"
     }
   },
   "fred": {
     "WALCL": {
       "last_date": "2026-12-16",
-      "age_hours": 232.9,
+      "age_hours": 256.0,
       "degraded": true
     },
     "WTREGEN": {
       "last_date": "2026-12-16",
-      "age_hours": 232.9,
+      "age_hours": 256.0,
       "degraded": true
     },
     "RRPONTSYD": {
       "last_date": "2026-12-24",
-      "age_hours": 40.9,
+      "age_hours": 64.0,
       "degraded": false
     },
     "VIXCLS": {
       "last_date": "2026-12-23",
-      "age_hours": 64.9,
+      "age_hours": 88.0,
       "degraded": false
     },
     "BAMLH0A0HYM2": {
       "last_date": "2026-12-23",
-      "age_hours": 64.9,
+      "age_hours": 88.0,
       "degraded": false
     }
   },
@@ -100,17 +100,17 @@
   },
   "momentum_12_1": {
     "returns": {
-      "BTC": -0.3146,
-      "ETH": -0.4217,
-      "SOL": -0.4199
+      "BTC": -0.3085,
+      "ETH": -0.4223,
+      "SOL": -0.424
     },
     "allocation": {
       "CASH": 1.0
     }
   },
   "flags": [
-    "WALCL DEGRADED (age 233h > 192h)",
-    "WTREGEN DEGRADED (age 233h > 192h)",
-    "QQQ FETCH FAILED: yahoo:curl: (22) The requested URL returned error: 429; stooq:'Date'; nasdaq:curl: (28) Operation timed out after 30002 milliseconds with 0 bytes received"
+    "WALCL DEGRADED (age 256h > 192h)",
+    "WTREGEN DEGRADED (age 256h > 192h)",
+    "QQQ FETCH FAILED: yahoo:curl: (22) The requested URL returned error: 429; stooq:'Date'; nasdaq:curl: (28) Operation timed out after 30000 milliseconds with 0 bytes received"
   ]
 }
