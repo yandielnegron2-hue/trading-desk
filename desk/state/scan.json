@@ -1,11 +1,11 @@
 {
- "generated_utc": "2026-12-26T16:03:41+00:00",
- "meme_dial": 0.25,
+ "generated_utc": "2026-12-27T16:48:42+00:00",
+ "meme_dial": 0.0,
  "api_calls": 8,
  "pools_seen": 140,
  "oldest_pool_age_h": {
   "solana": 0.0,
-  "bsc": 0.5
+  "bsc": 0.4
  },
  "errors": [
   "bsc p3: curl: (22) The requested URL returned error: 429"

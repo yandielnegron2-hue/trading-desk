@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-26T15:57:30+00:00",
+  "generated_utc": "2026-12-27T16:42:36+00:00",
   "inputs": {
     "liquidity": {
       "green": false,
@@ -9,30 +9,30 @@
       "degraded": true
     },
     "volatility": {
-      "green": true,
+      "green": false,
       "vix": 15.68,
       "as_of": "2026-12-23",
-      "degraded": false
+      "degraded": true
     },
     "credit": {
-      "green": true,
+      "green": false,
       "hy_oas": 3.55,
       "chg_4w": -0.22,
       "as_of": "2026-12-23",
-      "degraded": false
+      "degraded": true
     },
     "btc": {
       "green": false,
-      "close": 49334.23,
-      "sma200": 68392.64,
-      "as_of": "2026-12-26",
+      "close": 49851.37,
+      "sma200": 68334.34,
+      "as_of": "2026-12-27",
       "source": "coingecko"
     },
     "sol": {
       "green": false,
-      "close": 60.02,
-      "sma50": 67.2,
-      "as_of": "2026-12-26",
+      "close": 60.58,
+      "sma50": 66.62,
+      "as_of": "2026-12-27",
       "source": "coingecko"
     },
     "nasdaq": {
@@ -43,33 +43,33 @@
   "fred": {
     "WALCL": {
       "last_date": "2026-12-16",
-      "age_hours": 256.0,
+      "age_hours": 280.7,
       "degraded": true
     },
     "WTREGEN": {
       "last_date": "2026-12-16",
-      "age_hours": 256.0,
+      "age_hours": 280.7,
       "degraded": true
     },
     "RRPONTSYD": {
       "last_date": "2026-12-24",
-      "age_hours": 64.0,
+      "age_hours": 88.7,
       "degraded": false
     },
     "VIXCLS": {
       "last_date": "2026-12-23",
-      "age_hours": 88.0,
-      "degraded": false
+      "age_hours": 112.7,
+      "degraded": true
     },
     "BAMLH0A0HYM2": {
       "last_date": "2026-12-23",
-      "age_hours": 88.0,
-      "degraded": false
+      "age_hours": 112.7,
+      "degraded": true
     }
   },
   "dials": {
     "meme": {
-      "dial": 0.25,
+      "dial": 0.0,
       "status": "STAND DOWN",
       "inputs": [
         "liquidity",
@@ -79,8 +79,8 @@
       ]
     },
     "stocks": {
-      "dial": 0.5,
-      "status": "HALF",
+      "dial": 0.0,
+      "status": "STAND DOWN",
       "inputs": [
         "liquidity",
         "volatility",
@@ -89,7 +89,7 @@
       ]
     },
     "crypto": {
-      "dial": 0.33,
+      "dial": 0.0,
       "status": "STAND DOWN",
       "inputs": [
         "liquidity",
@@ -100,17 +100,19 @@
   },
   "momentum_12_1": {
     "returns": {
-      "BTC": -0.3085,
-      "ETH": -0.4223,
-      "SOL": -0.424
+      "BTC": -0.3112,
+      "ETH": -0.4274,
+      "SOL": -0.4307
     },
     "allocation": {
       "CASH": 1.0
     }
   },
   "flags": [
-    "WALCL DEGRADED (age 256h > 192h)",
-    "WTREGEN DEGRADED (age 256h > 192h)",
+    "WALCL DEGRADED (age 281h > 192h)",
+    "WTREGEN DEGRADED (age 281h > 192h)",
+    "VIXCLS DEGRADED (age 113h > 96h)",
+    "BAMLH0A0HYM2 DEGRADED (age 113h > 96h)",
     "QQQ FETCH FAILED: yahoo:curl: (22) The requested URL returned error: 429; stooq:'Date'; nasdaq:curl: (28) Operation timed out after 30000 milliseconds with 0 bytes received"
   ]
 }
