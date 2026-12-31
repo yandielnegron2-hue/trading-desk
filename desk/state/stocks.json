@@ -1,20 +1,20 @@
 {
- "generated_utc": "2026-12-30T17:39:30+00:00",
+ "generated_utc": "2026-12-31T17:42:21+00:00",
  "insider_buying": {
   "source": "SEC EDGAR Form 4 (daily index + raw filings)",
   "rule": ">=3 distinct insiders, code P, >$500k, last 30 days",
-  "coverage": "9598/25023 Form 4 filings parsed (38%); +400 this run; fills in over successive runs",
+  "coverage": "9997/25380 Form 4 filings parsed (39%); +400 this run; fills in over successive runs",
   "complete": false,
   "list": [
+   {
+    "symbol": "BORR",
+    "insiders": 3,
+    "open_market_buys_usd": 24028500
+   },
    {
     "symbol": "CMCT",
     "insiders": 3,
     "open_market_buys_usd": 15489838
-   },
-   {
-    "symbol": "BORR",
-    "insiders": 3,
-    "open_market_buys_usd": 5828500
    },
    {
     "symbol": "XRN",
@@ -63,7 +63,6 @@
   "reason": "needs QuantGPT"
  },
  "errors": [
-  "index 2026-12-29: curl: (22) The requested URL returned error: 403",
   "index 2026-12-25: curl: (22) The requested URL returned error: 403",
   "index 2026-12-24: curl: (22) The requested URL returned error: 403"
  ]
