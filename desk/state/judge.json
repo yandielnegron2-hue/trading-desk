@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-31T17:40:52+00:00",
+ "generated_utc": "2027-01-01T17:54:26+00:00",
  "engine": "PLACEHOLDER rule-based (Jev NOT CONNECTED)",
  "rules": "buyer_growth>=1.5, liquidity>=10% of mcap, 1h buys>sells; best buyer_growth wins",
  "considered": 0,
